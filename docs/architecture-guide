@@ -1,0 +1,11 @@
+# System Architecture Overview
+
+## Core Service Layers
+- Edge gateway: Routes incoming API traffic and enforce rate limits.
+- Application Workers: Processes background jobs and customer requests.
+- Primary Database: Stores transactional records with dialy snapshots
+
+
+## Reliability Targets
+  - Uptime Objective: 99.9% monthly availability across core endpoints.
+  - Recovery Time Objective: under 30 minutes for priority one incidents.
