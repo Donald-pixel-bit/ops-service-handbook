@@ -1,0 +1,12 @@
+# On-Call Incident Response Runbook
+
+## Severity Classification
+- SEV-1 (Criticial): Completeservice outage or data loss affecting all users.
+- SEV-2 (High): Degraded performance or partial feature unavailability.
+- SEV-3 (Moderate): Minor bug with a documented workaround
+
+## Escalation Steps & Recovery Steps
+1. Acknowledge the alert within 10 minutes and post an update in the incident channel.
+2. Identify recent deployments on mainand roll back if error rates spike.
+3. Verify service health metrics return to normal before marking resolved.
+4. Schedule a post-incident review within 48 hours.
